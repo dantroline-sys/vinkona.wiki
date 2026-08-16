@@ -1,0 +1,4 @@
+This project started out as an experiment. The idea was that a small language model’s strength is in formulating sentences and appropriate short responses to a well formed context, quickly and with a low hardware requirement. It turns out that more often than not, provided I gave the model the right context, it performed as good as or better than a frontier model, because it was actually faster and more accurate in its replies. The challenge now revolves around how to form this context in realtime so that it consistently outperforms. 
+
+Side quests are in usability and quality of life features, such as coding, music, speech to text/text to speech, calendar tools. I eventually want Vinkona/Vinur to replace my cloud AI subscriptions and make it possible for you to do the same.
+ 
