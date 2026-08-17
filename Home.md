@@ -9,3 +9,6 @@ Currently Vinkona and Vinur are both in the feature development stages and as su
 [Vinkona’s Brain](https://github.com/dantroline-sys/vinkona/wiki/Vinkona%E2%80%99s-Brain)
 
 [Hardware Requirements](https://github.com/dantroline-sys/vinkona/wiki/Hardware-Requirements)
+
+
+[TODO List](https://github.com/dantroline-sys/vinkona/wiki/To-Do-List)
