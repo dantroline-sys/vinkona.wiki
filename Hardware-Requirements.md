@@ -6,7 +6,7 @@ For now, this is what the system is being developed on:
 3. 256GB SSD. 
 4. An android phone. 
 
-At a bare minimum it is probably enough to have an 8GB GPU on an intel/AMD based motherboard. Vinkona should also run well on an M2 Mac Mini with 16GB unified RAM, which is part of my test equipment.
+At a bare minimum it is probably enough to have an 8GB GPU on an intel/AMD based motherboard. Vinkona should also run well on an M2 Mac Mini with 16GB unified RAM, which is part of my test equipment. At the very low ends of hardware you will probably not want to use Vinur but instead import kb files from external sources. I will be contributing some sample distilled kb’s in the near future. 
 
 I am deliberately targeting moderately low end hardware because I believe that the future of AI lives on the ground and not in the clouds. 
 
