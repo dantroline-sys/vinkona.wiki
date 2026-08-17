@@ -7,9 +7,9 @@ The bigger challenge will be in forming long-from answers and to see how far a s
 Side quests are in usability and quality of life features, such as coding, music, speech to text/text to speech, image reading/creating/editing, specific file editing (eg: spreadsheets, databases, documents), calendar tools and mobile device connectivity. I eventually want Vinkona/Vinur to replace my cloud AI subscriptions and make it possible for you to do the same.
  
 As the project evolves the feature-complete and maturity phase should include:
-- platform independence, runnable on Linux / Mac / Windows / Android / Apple / BSD
-- absolute east-of-use from install and fully automatic adaptive features to adapt to the user’s hardware realities
-- no terminal or web browser dependency for 
-- the ability to freely create, share and import knowledge bases (kb’s)
-- the ability for Vinkona to improve itself without user interaction by writing and improving its toolset locally
+- **platform independence**, runnable on Linux / Mac / Windows / Android / Apple / BSD
+- absolute **ease-of-use** from install and fully automatic adaptive features to adapt to the user’s hardware realities
+- no terminal or web browser dependency for vinkona. Full GUI option from the start.
+- the ability to freely create, share and import **knowledge bases** (kb’s)
+- the ability for Vinkona to **improve itself** without user interaction by writing and improving its toolset locally
 
