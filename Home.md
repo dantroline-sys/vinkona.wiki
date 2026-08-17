@@ -1,4 +1,4 @@
-Welcome to the vinkona wiki!
+Welcome to the vinkona wiki! None of _this_ page is AI slop!
 
 [Background and Mission](https://github.com/dantroline-sys/vinkona/wiki/Background-And-Mission)
 
