@@ -2,7 +2,7 @@ This project started out as an experiment. The idea was that a small language mo
 
 The challenge now revolves around how to form this context in real time so that it consistently outperforms. An absolute design requirement is to protect the user’s privacy, such that the system should be perfectly usable (after installation) without any network access, with external connections only occurring when absolutely needed. 
 
-The bigger challenge will be in forming long-from answers and to see how far a small language model (eg: 8GB VRAM) can be pushed, or whether swapping to CPU will ultimately be necessary for those more difficult tasks. 
+The bigger challenge will be in forming long-form answers and to see how far a small language model (eg: 8GB VRAM) can be pushed, or whether swapping to CPU will ultimately be necessary for those more difficult tasks. 
 
 Side quests are in usability and quality of life features, such as coding, music, speech to text/text to speech, image reading/creating/editing, specific file editing (eg: spreadsheets, databases, documents), calendar tools and mobile device connectivity. I eventually want Vinkona/Vinur to replace my cloud AI subscriptions and make it possible for you to do the same.
  
