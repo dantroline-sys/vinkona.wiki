@@ -1,4 +1,6 @@
-Welcome to the vinkona wiki! None of _this_ page is AI slop!
+None of _this_ page is AI slop!
+
+Here I discuss my ideas and vision for the project, as well as eventually writing a How-To.
 
 [Background and Mission](https://github.com/dantroline-sys/vinkona/wiki/Background-And-Mission)
 
